@@ -4,7 +4,7 @@
 
 Raqeeb AI is a student-led project at Assiut University, Egypt. It is a real-time system that detects the employees in a camera view, tracks each of them with a stable ID, estimates their body pose, recognises the actions they perform, identifies them by face, and produces an end-of-day report of everything detected for every employee.
 
-The first deployment is the university print shop, which employs 64 people and where smoking near paper and machinery is a real fire risk.
+The first deployment is the university print shop, which employs 68 people and where smoking near paper and machinery is a real fire risk.
 
 ## The problem
 
